@@ -1,0 +1,4 @@
+interface:
+  display_name: "清华邮箱"
+  short_description: "只读查询清华大学邮件，按北京时间整理通知、截止日期和待回复事项"
+  default_prompt: "使用 $tsinghua-mail 总结清华邮箱近 24 小时的新邮件，列出需要回复的事项和截止日期。"
